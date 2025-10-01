@@ -1,0 +1,69 @@
+{
+    "common": {
+      "app_name": "Autoservice",
+      "scan_to_order": "Escanea para pedir y pagar",
+      "language": "Idioma",
+      "theme": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema",
+      "back": "Atrás",
+      "continue": "Continuar",
+      "cancel": "Cancelar",
+      "confirm": "Confirmar",
+      "minutes_short": "min",
+      "ready_at": "Listo a las {time}",
+      "loading": "Cargando…",
+      "error": "Ocurrió un error",
+      "retry": "Reintentar"
+    },
+    "menu": {
+      "title": "Carta",
+      "categories": "Categorías",
+      "empty": "No hay productos disponibles",
+      "add": "Agregar",
+      "added": "Agregado",
+      "unavailable": "No disponible",
+      "out_of_stock": "Agotado",
+      "view_cart": "Ver carrito"
+    },
+    "cart": {
+      "title": "Tu pedido",
+      "note_placeholder": "Deja una nota para cocina…",
+      "tip": "Propina",
+      "subtotal": "Subtotal",
+      "total": "Total",
+      "send_order": "Enviar pedido",
+      "success_title": "Pedido realizado",
+      "success_body": "Estamos preparando tu orden.",
+      "view_status": "Ver estado"
+    },
+    "order": {
+      "status": {
+        "pending": "Pendiente",
+        "in_prep": "En preparación",
+        "ready": "Listo",
+        "served": "Servido",
+        "canceled": "Cancelado"
+      },
+      "eta": "ETA ~{minutes} {u}",
+      "number": "Pedido #{n}",
+      "your_order": "Tu pedido",
+      "track_title": "Estado del pedido",
+      "track_subtitle": "Actualizamos esta página en tiempo real."
+    },
+    "kitchen": {
+      "board_title": "Tablero de cocina",
+      "filters": {
+        "all": "Todos",
+        "pending": "Pendientes",
+        "in_prep": "En prep",
+        "ready": "Listos"
+      },
+      "take": "Tomar",
+      "mark_ready": "Marcar listo",
+      "mark_served": "Marcar servido",
+      "empty": "Aún no hay pedidos"
+    }
+  }
+  
